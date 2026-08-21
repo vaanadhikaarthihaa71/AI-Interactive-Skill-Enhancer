@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #F7F5EF;
+  --color-brand-indigo: #5B5FEF;
+  --color-brand-indigo-hover: #4E52E2;
+  --color-brand-indigo-light: #EEF0FE;
+  --color-brand-mint: #5FC9A5;
+  --color-brand-mint-dark: #4BB592;
+  --color-brand-mint-light: #EDFAF4;
+  --color-brand-peach: #FFB86B;
+  --color-brand-peach-light: #FFF6EC;
+  --color-brand-yellow: #FFD866;
+  --color-brand-yellow-light: #FFFBEA;
+  --color-brand-text: #29324D;
+  --color-brand-muted: #747B91;
+  --color-brand-success: #57B894;
+  --color-brand-locked: #D9DCE5;
+  --color-brand-locked-light: #F0F2F6;
+  --color-brand-card: #FFFFFF;
+}
+
+@layer base {
+  body {
+    font-family: 'Lexend', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #F7F5EF;
+    color: #29324D;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+  }
+}
+
+/* Accessible focus outline */
+*:focus-visible {
+  outline: 3px solid #5B5FEF;
+  outline-offset: 2px;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+

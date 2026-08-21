@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Interactive Skills Enhancer (ISE)",
+  "description": "Sensory-friendly interactive social, daily living tasks, do\u0027s \u0026 don\u0027ts, and emergency siren alarm practice in Tamil, English, and Hindi for children with ASD and ID.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
